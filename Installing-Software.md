@@ -1,1 +1,3 @@
-**Installing Software**
+# How to Install UnrealGameSync.
+---------------------------
+*Installing Software*
