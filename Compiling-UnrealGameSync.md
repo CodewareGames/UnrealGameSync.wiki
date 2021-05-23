@@ -3,8 +3,8 @@
 
 ### Required Software
 * Wix 3.8
-* ASP.NET 5 SDK [Optional]
-* ASP.NET 5 Hosting Bundle [Optional]
+* ASP.NET 5 SDK (MetadataServer) [Optional]
+* ASP.NET 5 Hosting Bundle (MetadataServer) [Optional]
 * Game Development with C++ & .Net Framework 4.5 or higher.
 
 ## Install Wix Toolset Build Tools & Extension
@@ -13,7 +13,7 @@
 - [Visual Studio 2017](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2017Extension)
 - [Visual Studio 2019](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2019Extension)
 
-## Install ASP.NET 5 SDK & Hosting Bundle [Optional]
+## Install ASP.NET 5 SDK & Hosting Bundle (MetadataServer) [Optional]
 1. Download and Install ASP.NET 5 SDK & Hosting Bundle [https://dotnet.microsoft.com/download/dotnet/5.0](https://dotnet.microsoft.com/download/dotnet/5.0)
 
 _**To compile the MetadataServer you need the SDK, if you are hosting the server somewhere else and only need to run it you only need the Hosting Bundle.**_
