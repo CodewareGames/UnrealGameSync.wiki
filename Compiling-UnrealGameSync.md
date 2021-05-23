@@ -13,7 +13,7 @@
 - [Visual Studio 2017](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2017Extension)
 - [Visual Studio 2019](https://marketplace.visualstudio.com/items?itemName=WixToolset.WixToolsetVisualStudio2019Extension)
 
-## Install ASP.NET 5 SDK & Hosting Bundle
+## Install ASP.NET 5 SDK & Hosting Bundle [Optional]
 1. Download and Install ASP.NET 5 SDK & Hosting Bundle [https://dotnet.microsoft.com/download/dotnet/5.0](https://dotnet.microsoft.com/download/dotnet/5.0)
 
 _**To compile the MetadataServer you need the SDK, if you are hosting the server somewhere else and only need to run it you only need the Hosting Bundle.**_
