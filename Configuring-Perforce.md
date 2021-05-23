@@ -1,8 +1,8 @@
-# Configuring Perforce
+# Configuring Perforce [Optional]
 ---------------------------
 
 ## Recommended Server Settings
-The following server settings is recommended but not required for UnrealGameSync
+The following server settings are recommended but not required for UnrealGameSync
 
 ### Set Password Security Level
 
@@ -38,8 +38,3 @@ _If everything was set correctly you should get: For server 'any', configuration
 _If everything was set correctly you should get: For server 'any', configuration variable 'dm.keys.hide' set to '2'_
 
 _**If all commands were successful you can close CMD (Command Prompt) and P4V.**_
-
-
-## Configure Depot
-1. Open P4Admin.
-2. Login into your server using the SuperUser account.
