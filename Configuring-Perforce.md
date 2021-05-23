@@ -12,4 +12,28 @@ The following server settings is recommended but not required for UnrealGameSync
 
 ![screenshot](https://i.imgur.com/blaIc8p.jpeg)
 
+### Disable Public User Account Creation
+
+1. Open P4V
+2. Login as the SuperUser Account. (Do Not Create A Workspace. leave it as default (optional))
+3. On the top menu bar go to Connection->Enviroment Settings make sure it's set to the SuperUser account and press OK.
+4. Open CMD (Command Prompt) and enter the following commands.
+
+**Disable Public User Account Creation**
+`p4 configure set dm.user.noautocreate=2`
+
+If everything was set correctly you should get: For server 'any', configuration variable 'dm.user.noautocreate' set to '2'
+
+**Disable Unauthorized Viewing Of Perforce User List**
+`p4 configure set run.users.authorize=1`
+
+If everything was set correctly you should get: For server 'any', configuration variable 'run.users.authorize' set to '1'
+
+**Disable Unauthorized Viewing Of Perforce Config Settings**
+`p4 configure set dm.keys.hide=2`
+
+If everything was set correctly you should get: For server 'any', configuration variable 'dm.keys.hide' set to '2'
+
+5. If all commands were successful you can close CMD (Command Prompt) and P4V.
+
  
