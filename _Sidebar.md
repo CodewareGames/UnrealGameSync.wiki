@@ -1,3 +1,3 @@
 **Installing UnrealGameSync**
-1. [Installing Software](https://github.com/codewaregames/UnrealGameSync/wiki/)
+1. [Installing Software](https://github.com/codewaregames/UnrealGameSync/wiki/Installing-Software)
 2. [Configuring Software](https://github.com/codewaregames/UnrealGameSync/wiki/)
