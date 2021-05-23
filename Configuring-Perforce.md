@@ -39,4 +39,7 @@ _If everything was set correctly you should get: For server 'any', configuration
 
 _**If all commands were successful you can close CMD (Command Prompt) and P4V.**_
 
- 
+
+## Configure Depot
+1. Open P4Admin.
+2. Login into your server using the SuperUser account.
