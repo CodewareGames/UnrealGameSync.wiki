@@ -1,2 +1,2 @@
-# Configuring Software
+# Configuring Perforce
 ---------------------------
