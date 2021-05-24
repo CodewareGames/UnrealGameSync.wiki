@@ -2,6 +2,8 @@
 ---------------------------
 There are several ways you can set up Perforce Depots, choose what makes the most sense for your game and/or needs.
 
+> We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used for UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
+
 ## Single Depot (Type Local)
 
 [Single Depot (Type Local)](#creating-single-depot-type-local)
@@ -66,8 +68,6 @@ We can then test the `MergeTest`for issues, if everything is oke we can merge `M
 
 ![screenshot](https://i.imgur.com/nErj3e9.jpg)
 
-> We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used for UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
-
 ## Creating Single Depot (Type Local)
 1. Open P4Admin.
 2. Login into your server using the SuperUser account.
@@ -89,6 +89,14 @@ We can then test the `MergeTest`for issues, if everything is oke we can merge `M
 ![screenshot](https://i.imgur.com/qeANd5Z.jpg)
 
 ## Creating Multi Depot (Type Stream/Branch)
-Same as [Single Depot (Type Stream/Branch)](#creating-single-depot-type-streambranch)
+There is no difference with [Single Depot (Type Stream/Branch)](#creating-single-depot-type-streambranch)
 
 ## What We Use.
+We use a combination of [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch) and [Single Depot (Type Local)](#single-depot-type-local).
+
+![screenshot](https://i.imgur.com/4zCckuC.jpeg)
+
+UnrealGameSync is a local type depot to host UnrealGameSync installer and to host the Update mechanics, the reason for this because UE4 is a [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch) which means that each branch the path of UnrealGameSync will change which will cause problems for UGS to load the applications update mechanics, this way there is only 1 location and 1 path for UnrealGameSync using depot type local.
+
+UE4 is a [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch) and all the reason to use it, is explained earlier.
+
