@@ -10,6 +10,7 @@ Perforce comes by default with a single depot (type local) called Depot, if you 
 
 [Single Depot (Type Stream/Branch)](#single-depot-type-streambranch)
 This is the same as [Single Depot (Type Local)](#single-depot-type-local) but instead, we use the type stream which means we can branch into different versions of the project, this is similar to how GitHub works with branches if you used that before.
+>The only issue with this setup is that there is no easy or structured way to update the Unreal Engine source code, this could potentially break your game and push back development until the issues/conflicts are fixed, in case your team wants to keep up to date with Epic's changes and Unreal Engine's releases, the [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch) is a better solution for that approach.
 
 ![screenshot](https://i0.wp.com/kahncode.com/wp-content/uploads/2019/11/p4_streams.png?w=727&ssl=1)
 > Source: kahncode.com
@@ -17,6 +18,7 @@ This is the same as [Single Depot (Type Local)](#single-depot-type-local) but in
 This type of depot is recommended if you work in a team and works for a single release/shipped game or an active development continues game where you continue to add new features and content.
 
 The idea behind this setup is that you have a single main depot where all changes go including new features/content, and bug fixes from your live game.
+
 ![screenshot](https://i.imgur.com/ci3fLw7.jpg)
 
 You can have single or several Development branches where your team works, each team can have a depot they work on, like a coding team, and an artist team and you merge code from the dev branches into the main branch.
@@ -27,9 +29,27 @@ When you have a stable and/or want to make a release version ready you create a 
 
 ![screenshot](https://i.imgur.com/mWsY8ue.jpeg)
 
->The only issue with this setup is that there is no easy or structured way to update the Unreal Engine source code, this could potentially break your game and push back development until the issues/conflicts are fixed, in case your team wants to keep up to date with Epic's changes and Unreal Engine's releases, the [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch) is a better solution for that approach.
-
 [Multi Depot (Type Stream/Branch)](#multi-depot-type-streambranch)
+This is the same as [Single Depot (Type Stream/Branch)](#single-depot-type-streambranch) but instead, you don't have 1 main depot but 3 or several this approach works best if your working in a team and you would like to periodically update the Unreal Engine Release, this works also if you customize the Engine but would like to also migrate to bug fixes from Epic.
+
+For this example, we are going to take the approach of having 3 Depots
+
+The concept of this approach is described in Unreal Engines Documentation:
+![screenshot](https://docs.unrealengine.com/Images/ProgrammingAndScripting/ProgrammingWithCPP/DownloadingSourceCode/UpdatingSourceCode/Perforce_IntegratingMergingBranching.webp)
+> Source: [docs.unrealengine.com](https://docs.unrealengine.com/en-US/ProgrammingAndScripting/ProgrammingWithCPP/DownloadingSourceCode/UpdatingSourceCode/index.html)
+
+Instead of a single main depot we have 3
+- Dev (Development Depot For Our Game/Engine)
+- Epic (Holds an untouched version of Unreal Engines Source code)
+- MergeTest (For testing the merge between our current Dev Depot and Epic Depot)
+
+![screenshot](https://i.imgur.com/EaxBIS6.jpg)
+
+We can create single or several Development depots just like standard stream option.
+![screenshot](https://i.imgur.com/jHLJIvm.jpg)
+
+We can create several release depot just like standard stream option.
+![screenshot](https://i.imgur.com/OBYzQux.jpeg)
 
 
 > We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used to distribute UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
