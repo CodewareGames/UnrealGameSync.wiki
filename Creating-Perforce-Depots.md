@@ -69,6 +69,14 @@ We can then test the `MergeTest`for issues, if everything is oke we can merge `M
 > We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used for UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
 
 ## Creating Single Depot (Type Local)
+1. Open P4Admin.
+2. Login into your server using the SuperUser account.
+3. Click on the tab called Depots
+4. Right-click in the list view and click on `New Depot`
+5. Enter the name of your depot, this can be anything you want.
+6. Select local under the Depot Type
+
+![screenshot](https://i.imgur.com/iPnbGYz.jpg)
 
 ## Creating Single Depot (Type Stream/Branch)
 
