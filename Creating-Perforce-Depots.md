@@ -45,14 +45,22 @@ Instead of a single main depot we have 3
 
 ![screenshot](https://i.imgur.com/EaxBIS6.jpg)
 
-We can create single or several Development depots just like standard stream option.
+We can create single or several Development depots just like the standard stream option.
+
 ![screenshot](https://i.imgur.com/jHLJIvm.jpg)
 
-We can create several release depot just like standard stream option.
+We can create several release depot just like the standard stream option.
+
 ![screenshot](https://i.imgur.com/OBYzQux.jpeg)
 
+But now we have the option to migrate from `Epic` -> `MergeTest`
+and from `Dev` -> `MergeTest` creating a version of your Game/Project with a newer version of the Engine.
 
-> We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used to distribute UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
+We can then test the `MergeTest`for issues, if everything is oke we can merge `MergeTest` -> `Dev` and create a new development depot, and continue development using the new version, and repeat the cycle when needed.
+
+![screenshot](https://i.imgur.com/nErj3e9.jpg)
+
+> We use a combination of both Multi Depot and Single Depot (Type Local), the Single Depot is used for UnrealGameSync Installer & Update mechanics, explained more in detail under [What We Use](#what-we-use).
 
 ## Single Depot (Type Local)
 
