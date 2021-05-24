@@ -52,3 +52,6 @@ Open UnrealGameSync Solution `Engine\Source\Programs\UnrealGameSync\UnrealGameSy
 2. Create 2 folders named Release & UnstableRelease inside the UnrealGameSync folder we created in step 1.
 3. Place all compiled files in UnrealGameSync compile step x inside the Release folder.
 ![screenshot](https://i.imgur.com/pgHjpQn.gif)
+
+### Recommended
+> I recommend to create a local depot called UnrealGameSync and place your installer and place update folders in there as well as explained in #
