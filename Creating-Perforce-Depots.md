@@ -79,7 +79,16 @@ We can then test the `MergeTest`for issues, if everything is oke we can merge `M
 ![screenshot](https://i.imgur.com/iPnbGYz.jpg)
 
 ## Creating Single Depot (Type Stream/Branch)
+1. Open P4Admin.
+2. Login into your server using the SuperUser account.
+3. Click on the tab called Depots
+4. Right-click in the list view and click on `New Depot`
+5. Enter the name of your depot, this can be anything you want.
+6. Select stream under the Depot Type
+
+![screenshot](https://i.imgur.com/qeANd5Z.jpg)
 
 ## Creating Multi Depot (Type Stream/Branch)
+Same as [Single Depot (Type Stream/Branch)](#creating-single-depot-type-streambranch)
 
 ## What We Use.
