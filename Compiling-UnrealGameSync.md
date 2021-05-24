@@ -55,3 +55,4 @@ Open UnrealGameSync Solution `Engine\Source\Programs\UnrealGameSync\UnrealGameSy
 
 ### Recommended
 > I recommend to create a local depot called UnrealGameSync and place your installer and place update folders in there as well as explained in [What We Us](creating-perforce-depots#what-we-use)
+> So your path under [DefaultDepotPath](defaultdepotpath) will be `//UnrealGameSync` and for [DefaultDepotPath](defaultdepotpath)
