@@ -20,7 +20,7 @@ Target Runtime: win-x64
 ```
 7. Click on Publish.
 8. 
-8. Continue with [Setting Database Settings](setting-database-settings)
+8. Continue with [Setting Database Settings](#setting-database-settings)
 
 ![screenshot](https://i.imgur.com/OhFJAy5.gif)
 
@@ -29,7 +29,7 @@ Target Runtime: win-x64
 1. Download this Github Repo either thru git clone/fork or using the download button
 2. Open the UnrealGameSync.sln solution
 3. Right-click on the project MetadataServer and click on Build
-4. Continue with [Setting Database Settings](setting-database-settings)
+4. Continue with [Setting Database Settings](#setting-database-settings)
 
 ## Setting Database Settings
 
