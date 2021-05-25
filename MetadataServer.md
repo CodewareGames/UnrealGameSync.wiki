@@ -40,5 +40,5 @@ Target Runtime: win-x64
 
 4. On the top bar click on Server->Users and Privileges
 5. Click on Add Account, and Fill in `Login Name` and `Password`
-6. Click on the tab `Schema Privileges` and add a Entry for the schema `ugs_db`
+6. Click on the tab `Schema Privileges` and add an Entry for the schema `ugs_db`
 In the publish directory you will find a file called `appsettings.json` open that with your favorite text editor, Under `ConnectionStrings` you will see `MySqlConnection` here we have to set our settings to connect to our MySql Database. (Do not use root account!!!)
