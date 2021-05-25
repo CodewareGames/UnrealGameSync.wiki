@@ -7,3 +7,6 @@ UnrealGameSync can communicate with a web service to share information between t
 
 _**Source: [Epic Games Documentation](https://docs.unrealengine.com/en-US/ProductionPipelines/DeployingTheEngine/UnrealGameSync/Reference/index.html)**_
 
+1. Download this Github Repo either thru git clone / fork or using the download button
+2. Open the 
+
