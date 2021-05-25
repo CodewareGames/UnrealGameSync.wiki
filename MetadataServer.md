@@ -7,6 +7,30 @@ UnrealGameSync can communicate with a web service to share information between t
 
 _**Source: [Epic Games Documentation](https://docs.unrealengine.com/en-US/ProductionPipelines/DeployingTheEngine/UnrealGameSync/Reference/index.html)**_
 
-1. Download this Github Repo either thru git clone / fork or using the download button
-2. Open the 
+## Hosting On IIS (Recommended)
+1. Download this Github Repo either thru git clone/fork or using the download button
+2. Open the UnrealGameSync.sln solution
+3. Right-click on the project MetadataServer and click on Publish
+4. Select Folder as your Target, and click next
+5. You can change the folder location of where the files will be exported but that's up to you, click on Finish.
+6. Click on Edit Publish Profile (blue pen) behind Target Runtime, and set the following settings.
+```
+Deployment Mode: Framework-Dependent
+Target Runtime: win-x64
+```
+7. Click on Publish.
+8. 
+8. Continue with [Setting Database Settings](setting-database-settings)
 
+![screenshot](https://i.imgur.com/OhFJAy5.gif)
+
+
+## Run Without IIS
+1. Download this Github Repo either thru git clone/fork or using the download button
+2. Open the UnrealGameSync.sln solution
+3. Right-click on the project MetadataServer and click on Build
+4. Continue with [Setting Database Settings](setting-database-settings)
+
+## Setting Database Settings
+
+In the publish directory you will find a file called `appsettings.json` open that with your favorite text editor, Under `ConnectionStrings` you will see `MySqlConnection` here we have to set our settings to connect to our MySql Database. (Do not use root account!!!)
