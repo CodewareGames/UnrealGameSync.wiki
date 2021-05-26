@@ -7,9 +7,30 @@ UnrealGameSync can communicate with a web service to share information between t
 
 _**Source: [Epic Games Documentation](https://docs.unrealengine.com/en-US/ProductionPipelines/DeployingTheEngine/UnrealGameSync/Reference/index.html)**_
 
+## Database Setup
+1. Open MySQL WorkBench
+2. Click on file, Open MySql Script, navigate to this Github project on your computer, under MetadataServer you will see a Setup.sql file select and click on Open.
+3. Click on Execute.
+
+![screenshot](https://i.imgur.com/WEhX0C6.jpg)
+
+4. On the top bar click on Server->Users and Privileges
+5. Click on Add Account, and Fill in `Login Name` and `Password`
+6. Click on the tab `Schema Privileges` and add an Entry for the schema `ugs_db`
+7. Under Object Rights Select the following options: SELECT, INSERT, UPDATE, DELETE, EXECUTE
+8. Click On Apply
+
+![screenshot](https://i.imgur.com/2axYZsT.jpg)
+
 ## Hosting On IIS (Recommended)
-1. Download this Github Repo either thru git clone/fork or using the download button
-2. Open the UnrealGameSync.sln solution
+1. Open the UnrealGameSync.sln solution
+2. Open `appsettings.json`
+3. Set username and password in the `MySqlConnection` string that we created in [Database Setup](#database-setup) Step 5.
+```
+"ConnectionStrings": {
+    "MySqlConnection": "server=localhost;UserId=YourUserName;password=YourPassword;"
+  }
+```
 3. Right-click on the project MetadataServer and click on Publish
 4. Select Folder as your Target, and click next
 5. You can change the folder location of where the files will be exported but that's up to you, click on Finish.
@@ -25,20 +46,15 @@ Target Runtime: win-x64
 ![screenshot](https://i.imgur.com/OhFJAy5.gif)
 
 
-## Run Without IIS
-1. Download this Github Repo either thru git clone/fork or using the download button
-2. Open the UnrealGameSync.sln solution
-3. Right-click on the project MetadataServer and click on Build
-4. Continue with [Setting Database Settings](#setting-database-settings)
-
-## Database Setup
-1. Open MySQL WorkBench
-2. Click on file, Open MySql Script, navigate to this Github project on your computer, under MetadataServer you will see a Setup.sql select and click on open.
-3. Click on Execute.
-
-![screenshot](https://i.imgur.com/WEhX0C6.jpg)
-
-4. On the top bar click on Server->Users and Privileges
-5. Click on Add Account, and Fill in `Login Name` and `Password`
-6. Click on the tab `Schema Privileges` and add an Entry for the schema `ugs_db`
-In the publish directory you will find a file called `appsettings.json` open that with your favorite text editor, Under `ConnectionStrings` you will see `MySqlConnection` here we have to set our settings to connect to our MySql Database. (Do not use root account!!!)
+## Run Without IIS (Not Recommended)
+1. Open the UnrealGameSync.sln solution
+2. Open `appsettings.json`
+3. Set username and password in the `MySqlConnection` string that we created in [Database Setup](#database-setup) Step 5.
+```
+"ConnectionStrings": {
+    "MySqlConnection": "server=localhost;UserId=YourUserName;password=YourPassword;"
+  }
+```
+4. Right-click on the project MetadataServer and click on Build
+5. Navigate to `http://localhost:5000/api/latest`
+6. You should see something like `{"lastEventId":0,"lastCommentId":0,"lastBuildId":0}` means everything is working.
