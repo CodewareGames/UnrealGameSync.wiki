@@ -40,10 +40,36 @@ Deployment Mode: Framework-Dependent
 Target Runtime: win-x64
 ```
 7. Click on Publish.
-8. Do the Steps in [Database Setup](#setup-database) before continuing.
-9. 
 
 ![screenshot](https://i.imgur.com/OhFJAy5.gif)
+
+8. Navigate to the directory you published the MetadataServer and Copy all files and folders.
+9. Navigate to `C:/inetpub` and create a folder `sites`
+10. Inside the folder `sites` create another folder called MetadataServer.
+11. Paste all files and folders we copied from the published inside the MetadataServer.
+12. Open IIS (Internet Information Services) Manager. (If you don't have IIS installed, you can google how to enable it under windows features I won't cover that in this guide)
+13. Right-click on sites and press `Add Website`
+14. Enter any name you want for the `Website Name`
+15. Under `Physical Path` navigate to `C:/inetpub/sites/MetadataServer` and press OK
+16. Under Binding set the Port you would like to use.
+17. Leave IP Address to `All Unassigned` 
+18. Under `Host Name` type `localhost` (This will only make it work locally, in order for it to work from the outside of the localhost change the IP Address from `All Unassigned` to the IP Address of the PC you are running it from, and leave `Host Name` blank, MetadataServer is not made to be exposed to the public, you can, however, it's not recommended you should use a VPN to access the MetadataServer locally but I will not cover that here)
+
+![screenshot](https://i.imgur.com/NkhJxuP.jpg)
+
+18. Press OK
+19. Click on `Application Pools` and you will see the Website we just created.
+
+![screenshot](https://i.imgur.com/RT62eSy.jpg)
+
+20. Right-click the Application Pool that was created for your website.
+21. Change the .Net CLR Version to `No Managed Code`
+
+![screenshot](https://i.imgur.com/nwxDv5M.jpg)
+
+22. Press OK
+23. Navigate to `http://localhost:yourport/api/latest` in this example I would navigate to `http://localhost:40303/api/latest`
+24. You should see something like `{"lastEventId":0,"lastCommentId":0,"lastBuildId":0}` means everything is working.
 
 
 ## Run Without IIS (Not Recommended)
